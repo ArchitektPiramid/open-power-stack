@@ -1,0 +1,45 @@
+
+# Local project settings
+*.kicad_prl
+
+# Local history (KiCad 9+)
+.history/
+
+# Backups
+*-backups/
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-save.pro
+*-save.kicad_pcb
+
+# Autosave
+_autosave-*
+\#auto_saved_files#
+
+# Lock files
+~*.lck
+.~lock.*#
+
+# Temporary files
+*.000
+*.tmp
+*~
+fp-info-cache
+*-cache*
+
+# Generated netlists
+*.net
+
+# Autorouter files
+*.dsn
+*.ses
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+/test/
+/docs/prv/
