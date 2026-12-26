@@ -1,0 +1,10 @@
+(sym_lib_table
+  (version 7)
+  (lib
+    (name "project_library")
+    (type "KiCad")
+    (uri "${KIPRJMOD}/../../../libraries/project_symbols.kicad_sym")
+    (options "")
+    (descr "Open Power Stack shared symbols")
+  )
+)

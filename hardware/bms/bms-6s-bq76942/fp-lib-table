@@ -1,0 +1,10 @@
+(fp_lib_table
+  (version 7)
+  (lib
+    (name "project_footprints")
+    (type "KiCad")
+    (uri "${KIPRJMOD}/../../../libraries/project_footprints.pretty")
+    (options "")
+    (descr "Open Power Stack shared footprints")
+  )
+)
