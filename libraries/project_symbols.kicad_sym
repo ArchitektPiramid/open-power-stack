@@ -32,7 +32,7 @@
 				)
 			)
 		)
-		(property "Footprint" "BQ25713:RSN0032B_WQFN-32-1EP_4x4mm_P0.4mm"
+		(property "Footprint" "project_footprints:TI_RSN0032B_WQFN-32-1EP_4x4mm_P0.4mm"
 			(at 0 -43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -762,7 +762,7 @@
 				(justify left top)
 			)
 		)
-		(property "Footprint" "BQ76942PFBR:QFP50P900X900X120-48N"
+		(property "Footprint" "Package_QFP:TQFP-48_7x7mm_P0.5mm"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -842,7 +842,7 @@
 				)
 			)
 		)
-		(property "ki_fp_filters" "TI_PFB0048A_TQFP-48_*"
+		(property "ki_fp_filters" "TQFP-48_7x7mm_P0.5mm"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1770,7 +1770,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "project_footprints:BatteryHolder_1x18650_THT_TypeA"
+		(property "Footprint" "project_footprints:BatteryHolder_1x18650_SMD_TypeA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1782,7 +1782,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/1042_Adafruit.pdf"
+		(property "Datasheet" ""
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1984,7 +1984,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "ISO1640BDR:SOIC127P599X175-8N"
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1996,7 +1996,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/iso1640.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2019,19 +2019,7 @@
 				(justify bottom)
 			)
 		)
-		(property "MANUFACTURER" "Texas Instruments"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "1.75mm"
+		(property "Manufacturer" "Texas Instruments"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2055,43 +2043,7 @@
 				(justify bottom)
 			)
 		)
-		(property "PARTREV" "D"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Package" "- Texas Instruments"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/ISO1640BDR/Texas+Instruments/view-part/"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "STANDARD" "IPC 7351B"
+		(property "Package" "SOIC-8 (D)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2341,7 +2293,19 @@
 				(justify bottom)
 			)
 		)
-		(property "Manufacturer" " GlobTek, Inc."
+		(property "Package" "Horizontal THT"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Manufacturer" "GlobTek, Inc."
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

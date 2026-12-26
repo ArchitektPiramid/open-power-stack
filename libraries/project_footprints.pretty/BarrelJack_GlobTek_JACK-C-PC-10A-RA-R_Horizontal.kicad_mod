@@ -27,7 +27,7 @@
 			)
 		)
 	)
-	(property "Datasheet" ""
+	(property "Datasheet" "https://en.globtek.com/pdf/JACK-C-PC-10A-RA%28R%29-RevE-Effective%2001_09_2021%2004_21.pdf"
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)

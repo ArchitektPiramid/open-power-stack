@@ -1,0 +1,127 @@
+(footprint "EdgeBridge_7x_P4mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(layer "F.Cu")
+	(descr "Seven-position signal bridge outline, 4 mm pitch")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6459efb6-532d-4a65-b248-98a7989c80c6")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.13)
+			)
+		)
+	)
+	(property "Value" "EdgeBridge_7x_P4mm"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e0584636-236d-4367-80d9-f29c3df81fa7")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.13)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "74c3193d-e0ea-4fde-9668-41cdda1c07ac")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "63918d40-fecc-4fc9-bd4b-3f588342588f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -13 -4.1)
+		(end -12.7 -4.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "d81a64c0-1991-4842-80f9-7dd94eab6c80")
+	)
+	(fp_line
+		(start -13 -1)
+		(end -13 -4.1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "1c1d5873-a90d-4445-908d-4da8b6205bd3")
+	)
+	(fp_line
+		(start -12.7 -4.4)
+		(end 12.7 -4.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "f8201bc6-3ae1-4a0e-a8ce-a55d8d4c9aa4")
+	)
+	(fp_line
+		(start 12.7 -4.4)
+		(end 13 -4.1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "61da199b-ab01-4902-90f5-eb02ddfa8031")
+	)
+	(fp_line
+		(start 13 -4.1)
+		(end 13 -1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "6d5a40e8-447b-4421-a549-aa15e246ba5b")
+	)
+	(fp_arc
+		(start -13 -1)
+		(mid -13.292896 -0.292896)
+		(end -14 0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "cdb9cda4-be38-4b87-bd06-f7b5482a03fe")
+	)
+	(fp_arc
+		(start 14 0)
+		(mid 13.292893 -0.292893)
+		(end 13 -1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "3fb1fed1-204c-4965-8b8d-d6f493e70402")
+	)
+	(embedded_fonts no)
+)

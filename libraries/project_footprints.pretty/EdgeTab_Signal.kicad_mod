@@ -1,0 +1,91 @@
+(footprint "EdgeTab_Signal"
+	(version 20260206)
+	(generator "pcbnew")
+	(layer "F.Cu")
+	(descr "Double-sided signal contact for 4 mm pitch bridge")
+	(property "Reference" "REF**"
+		(at 0 7 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "50ae803d-1619-463c-992c-e5e0d263744f")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.13)
+			)
+		)
+	)
+	(property "Value" "EdgeTab_Signal"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "420be0b4-21b8-4167-9353-c51a7d601e4d")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.13)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b8186114-a47d-4b71-b4b8-523d8bfe0f06")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d846dc6a-8b90-4eb6-b69e-45ef7af13758")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(pad "1" smd roundrect
+		(at 0 -1)
+		(size 1.4 5.9)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.12)
+		(uuid "9879bb10-1974-4109-ae80-c28c180f87d1")
+	)
+	(pad "1" smd roundrect
+		(at 0 -1)
+		(size 1.4 5.9)
+		(layers "B.Cu" "B.Mask")
+		(roundrect_rratio 0.12)
+		(uuid "209ef5a1-c961-4e25-a4f2-8966407a91a7")
+	)
+	(pad "1" smd roundrect
+		(at 0 2.1)
+		(size 2 3.8)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.22)
+		(uuid "c3ed2033-b193-4995-b885-354a2d596d7b")
+	)
+	(pad "1" smd roundrect
+		(at 0 2.1)
+		(size 2 3.8)
+		(layers "B.Cu" "B.Mask")
+		(roundrect_rratio 0.22)
+		(uuid "ee13b8d3-4e31-448e-811d-0729891a5ac9")
+	)
+	(pad "1" thru_hole circle
+		(at 0 2.65)
+		(size 1.15 1.15)
+		(drill 0.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e636c941-cc8c-4c9a-a7de-adbe0e665890")
+	)
+	(embedded_fonts no)
+)
