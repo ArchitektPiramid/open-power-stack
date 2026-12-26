@@ -1,0 +1,18 @@
+(version 1)
+
+# JLCPCB routed FR-4 edges. Keep the tighter design margin outside the tabs.
+(rule "Board edge"
+    (constraint edge_clearance (min 0.50mm)))
+
+(rule "Signal contact pads"
+    (condition "A.Type == 'Pad' && (A.memberOfFootprint('J3') || A.memberOfFootprint('J4') || A.memberOfFootprint('J5') || A.memberOfFootprint('J6') || A.memberOfFootprint('J7') || A.memberOfFootprint('J8') || A.memberOfFootprint('J9'))")
+    (constraint edge_clearance (min 0.45mm)))
+
+(rule "Power contact pads"
+    (condition "A.Type == 'Pad' && (A.memberOfFootprint('J1') || A.memberOfFootprint('J2'))")
+    (constraint edge_clearance (min 0.30mm)))
+
+# J3 and J9 have 0.30 mm to the bridge sides, 0.45 mm to the tip.
+(rule "Outer signal contact pads"
+    (condition "A.Type == 'Pad' && (A.memberOfFootprint('J3') || A.memberOfFootprint('J9'))")
+    (constraint edge_clearance (min 0.30mm)))

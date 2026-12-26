@@ -244,7 +244,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "project_library:18650_1s_01"
+		(symbol "project_library:BatteryHolder_1x18650"
 			(pin_names
 				(offset 1.016)
 			)
@@ -264,7 +264,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "18650_1s_01"
+			(property "Value" "BatteryHolder_1x18650"
 				(at -3.81 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -275,7 +275,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "1042:BAT_1042"
+			(property "Footprint" "project_footprints:BatteryHolder_1x18650_SMD_TypeA"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -287,7 +287,7 @@
 					(justify bottom)
 				)
 			)
-			(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/1042_Adafruit.pdf"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -299,7 +299,7 @@
 					(justify bottom)
 				)
 			)
-			(property "Description" "SMT Holder for 18650 Battery"
+			(property "Description" "Single-cell 18650 battery holder for PCB mounting"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -311,7 +311,7 @@
 					(justify bottom)
 				)
 			)
-			(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/1042_Adafruit.pdf"
+			(property "ki_fp_filters" "BatteryHolder_1x18650_*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -320,94 +320,9 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify bottom)
 				)
 			)
-			(property "MANUFACTURER" "Keystone Electronics Corp."
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "MAXIMUM_PACKAGE_HEIGHT" "15.11mm"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "MPN" "1042"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "PARTREV" "E"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Package" "NON STANDARD-5 Keystone"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "SOURCE_URL" "https://www.snapeda.com/parts/1042/Keystone/view-part/"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "STANDARD" "Manufacturer Recommendations"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(symbol "18650_1s_01_0_0"
+			(symbol "BatteryHolder_1x18650_0_0"
 				(polyline
 					(pts
 						(xy -3.81 1.905) (xy -2.54 1.905)
@@ -714,7 +629,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Pin")
-		(at 177.8 88.9 90)
+		(at 124.46 88.9 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -725,7 +640,7 @@
 		(fields_autoplaced yes)
 		(uuid "0e6468d1-6ae9-42bb-a4c8-f08edea03c24")
 		(property "Reference" "J1"
-			(at 179.07 86.9949 90)
+			(at 125.73 86.9949 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -735,8 +650,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "B1"
-			(at 179.07 89.5349 90)
+		(property "Value" "B+"
+			(at 125.73 89.5349 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -746,8 +661,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_Wire:SolderWirePad_1x01_SMD_3x6mm"
-			(at 177.8 88.9 0)
+		(property "Footprint" "project_footprints:EdgeTab_Power_Positive"
+			(at 124.46 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -758,7 +673,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 177.8 88.9 0)
+			(at 124.46 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -769,7 +684,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 177.8 88.9 0)
+			(at 124.46 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -792,7 +707,7 @@
 		)
 	)
 	(symbol
-		(lib_id "project_library:18650_1s_01")
+		(lib_id "project_library:BatteryHolder_1x18650")
 		(at 151.13 68.58 0)
 		(unit 1)
 		(body_style 1)
@@ -803,7 +718,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "11ccf3a0-fea1-464a-9425-7daeb02b5ff7")
-		(property "Reference" "BT2"
+		(property "Reference" "BT3"
 			(at 150.495 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -813,7 +728,7 @@
 				)
 			)
 		)
-		(property "Value" "18650_2s"
+		(property "Value" "18650"
 			(at 150.495 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -823,7 +738,7 @@
 				)
 			)
 		)
-		(property "Footprint" "project_footprints:18650_1s_01"
+		(property "Footprint" "project_footprints:BatteryHolder_1x18650_SMD_TypeA"
 			(at 151.13 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -835,7 +750,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/1042_Adafruit.pdf"
+		(property "Datasheet" "https://www.keyelco.com/product.cfm/Surface-Mount/1042/product_id/918"
 			(at 151.13 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -847,7 +762,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Description" "SMT Holder for 18650 Battery"
+		(property "Description" "Single-cell 18650 battery holder for PCB mounting"
 			(at 151.13 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -859,31 +774,7 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/1042_Adafruit.pdf"
-			(at 151.13 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "Keystone Electronics Corp."
-			(at 151.13 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "15.11mm"
+		(property "Manufacturer" "Keystone Electronics Corp."
 			(at 151.13 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -907,43 +798,7 @@
 				(justify bottom)
 			)
 		)
-		(property "PARTREV" "E"
-			(at 151.13 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Package" "NON STANDARD-5 Keystone"
-			(at 151.13 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/1042/Keystone/view-part/"
-			(at 151.13 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "STANDARD" "Manufacturer Recommendations"
+		(property "Package" "SMD"
 			(at 151.13 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -964,7 +819,7 @@
 		(instances
 			(project "battery-carrier-4s"
 				(path "/a06b61e4-2f71-47df-8675-3e2b29815e6c"
-					(reference "BT2")
+					(reference "BT3")
 					(unit 1)
 				)
 			)
@@ -1048,7 +903,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Pin")
-		(at 102.87 88.9 90)
+		(at 73.66 88.9 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1059,7 +914,7 @@
 		(fields_autoplaced yes)
 		(uuid "220ae48d-b1d8-4a52-b029-7236ff1f6517")
 		(property "Reference" "J7"
-			(at 104.14 86.9949 90)
+			(at 74.93 86.9949 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1069,8 +924,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "B7"
-			(at 104.14 89.5349 90)
+		(property "Value" "B5"
+			(at 74.93 89.5349 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1080,8 +935,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_Wire:SolderWirePad_1x01_SMD_3x6mm"
-			(at 102.87 88.9 0)
+		(property "Footprint" "project_footprints:EdgeTab_Signal"
+			(at 73.66 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1092,7 +947,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 102.87 88.9 0)
+			(at 73.66 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1103,7 +958,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 102.87 88.9 0)
+			(at 73.66 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1127,7 +982,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Pin")
-		(at 142.24 88.9 90)
+		(at 160.02 88.9 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1138,7 +993,7 @@
 		(fields_autoplaced yes)
 		(uuid "49d79a80-a79a-415a-b5c6-2e646e6074c7")
 		(property "Reference" "J3"
-			(at 143.51 86.9949 90)
+			(at 161.29 86.9949 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1148,8 +1003,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "B3"
-			(at 143.51 89.5349 90)
+		(property "Value" "B2"
+			(at 161.29 89.5349 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1159,8 +1014,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_Wire:SolderWirePad_1x01_SMD_3x6mm"
-			(at 142.24 88.9 0)
+		(property "Footprint" "project_footprints:EdgeTab_Signal"
+			(at 160.02 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1171,7 +1026,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 142.24 88.9 0)
+			(at 160.02 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1182,7 +1037,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 142.24 88.9 0)
+			(at 160.02 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1206,7 +1061,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Pin")
-		(at 110.49 88.9 90)
+		(at 142.24 88.9 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1217,7 +1072,7 @@
 		(fields_autoplaced yes)
 		(uuid "52769e90-3671-4c16-9ee3-e32a930c3885")
 		(property "Reference" "J6"
-			(at 111.76 86.9949 90)
+			(at 143.51 86.9949 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1227,8 +1082,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "B6"
-			(at 111.76 89.5349 90)
+		(property "Value" "B3"
+			(at 143.51 89.5349 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1238,8 +1093,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_Wire:SolderWirePad_1x01_SMD_3x6mm"
-			(at 110.49 88.9 0)
+		(property "Footprint" "project_footprints:EdgeTab_Signal"
+			(at 142.24 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1250,7 +1105,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 110.49 88.9 0)
+			(at 142.24 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1261,7 +1116,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 110.49 88.9 0)
+			(at 142.24 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1436,7 +1291,7 @@
 		)
 	)
 	(symbol
-		(lib_id "project_library:18650_1s_01")
+		(lib_id "project_library:BatteryHolder_1x18650")
 		(at 186.69 68.58 0)
 		(unit 1)
 		(body_style 1)
@@ -1447,7 +1302,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7f118a7b-6381-4fa4-8333-ecac2e9f8d66")
-		(property "Reference" "BT4"
+		(property "Reference" "BT1"
 			(at 186.055 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1457,7 +1312,7 @@
 				)
 			)
 		)
-		(property "Value" "18650_4s"
+		(property "Value" "18650"
 			(at 186.055 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1467,7 +1322,7 @@
 				)
 			)
 		)
-		(property "Footprint" "project_footprints:18650_1s_01"
+		(property "Footprint" "project_footprints:BatteryHolder_1x18650_SMD_TypeA"
 			(at 186.69 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -1479,7 +1334,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/1042_Adafruit.pdf"
+		(property "Datasheet" "https://www.keyelco.com/product.cfm/Surface-Mount/1042/product_id/918"
 			(at 186.69 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -1491,7 +1346,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Description" "SMT Holder for 18650 Battery"
+		(property "Description" "Single-cell 18650 battery holder for PCB mounting"
 			(at 186.69 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -1503,31 +1358,7 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/1042_Adafruit.pdf"
-			(at 186.69 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "Keystone Electronics Corp."
-			(at 186.69 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "15.11mm"
+		(property "Manufacturer" "Keystone Electronics Corp."
 			(at 186.69 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -1551,43 +1382,7 @@
 				(justify bottom)
 			)
 		)
-		(property "PARTREV" "E"
-			(at 186.69 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Package" "NON STANDARD-5 Keystone"
-			(at 186.69 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/1042/Keystone/view-part/"
-			(at 186.69 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "STANDARD" "Manufacturer Recommendations"
+		(property "Package" "SMD"
 			(at 186.69 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -1608,14 +1403,14 @@
 		(instances
 			(project "battery-carrier-4s"
 				(path "/a06b61e4-2f71-47df-8675-3e2b29815e6c"
-					(reference "BT4")
+					(reference "BT1")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "project_library:18650_1s_01")
+		(lib_id "project_library:BatteryHolder_1x18650")
 		(at 168.91 68.58 0)
 		(unit 1)
 		(body_style 1)
@@ -1626,7 +1421,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8160c59f-32e3-43dc-838a-26ed373a9017")
-		(property "Reference" "BT3"
+		(property "Reference" "BT2"
 			(at 168.275 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1636,7 +1431,7 @@
 				)
 			)
 		)
-		(property "Value" "18650_3s"
+		(property "Value" "18650"
 			(at 168.275 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1646,7 +1441,7 @@
 				)
 			)
 		)
-		(property "Footprint" "project_footprints:18650_1s_01"
+		(property "Footprint" "project_footprints:BatteryHolder_1x18650_SMD_TypeA"
 			(at 168.91 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -1658,7 +1453,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/1042_Adafruit.pdf"
+		(property "Datasheet" "https://www.keyelco.com/product.cfm/Surface-Mount/1042/product_id/918"
 			(at 168.91 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -1670,7 +1465,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Description" "SMT Holder for 18650 Battery"
+		(property "Description" "Single-cell 18650 battery holder for PCB mounting"
 			(at 168.91 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -1682,31 +1477,7 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/1042_Adafruit.pdf"
-			(at 168.91 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "Keystone Electronics Corp."
-			(at 168.91 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "15.11mm"
+		(property "Manufacturer" "Keystone Electronics Corp."
 			(at 168.91 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -1730,43 +1501,7 @@
 				(justify bottom)
 			)
 		)
-		(property "PARTREV" "E"
-			(at 168.91 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Package" "NON STANDARD-5 Keystone"
-			(at 168.91 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/1042/Keystone/view-part/"
-			(at 168.91 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "STANDARD" "Manufacturer Recommendations"
+		(property "Package" "SMD"
 			(at 168.91 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -1787,14 +1522,14 @@
 		(instances
 			(project "battery-carrier-4s"
 				(path "/a06b61e4-2f71-47df-8675-3e2b29815e6c"
-					(reference "BT3")
+					(reference "BT2")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "project_library:18650_1s_01")
+		(lib_id "project_library:BatteryHolder_1x18650")
 		(at 133.35 68.58 0)
 		(unit 1)
 		(body_style 1)
@@ -1805,7 +1540,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "94e94660-f91f-49ed-9044-6e513163d72c")
-		(property "Reference" "BT1"
+		(property "Reference" "BT4"
 			(at 132.715 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1815,7 +1550,7 @@
 				)
 			)
 		)
-		(property "Value" "18650_1s"
+		(property "Value" "18650"
 			(at 132.715 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1825,7 +1560,7 @@
 				)
 			)
 		)
-		(property "Footprint" "project_footprints:18650_1s_01"
+		(property "Footprint" "project_footprints:BatteryHolder_1x18650_SMD_TypeA"
 			(at 133.35 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -1837,7 +1572,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/1042_Adafruit.pdf"
+		(property "Datasheet" "https://www.keyelco.com/product.cfm/Surface-Mount/1042/product_id/918"
 			(at 133.35 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -1849,7 +1584,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Description" "SMT Holder for 18650 Battery"
+		(property "Description" "Single-cell 18650 battery holder for PCB mounting"
 			(at 133.35 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -1861,31 +1596,7 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/1042_Adafruit.pdf"
-			(at 133.35 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "Keystone Electronics Corp."
-			(at 133.35 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "15.11mm"
+		(property "Manufacturer" "Keystone Electronics Corp."
 			(at 133.35 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -1909,43 +1620,7 @@
 				(justify bottom)
 			)
 		)
-		(property "PARTREV" "E"
-			(at 133.35 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Package" "NON STANDARD-5 Keystone"
-			(at 133.35 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/1042/Keystone/view-part/"
-			(at 133.35 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "STANDARD" "Manufacturer Recommendations"
+		(property "Package" "SMD"
 			(at 133.35 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -1966,7 +1641,7 @@
 		(instances
 			(project "battery-carrier-4s"
 				(path "/a06b61e4-2f71-47df-8675-3e2b29815e6c"
-					(reference "BT1")
+					(reference "BT4")
 					(unit 1)
 				)
 			)
@@ -1974,7 +1649,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Pin")
-		(at 160.02 88.9 90)
+		(at 196.85 88.9 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1985,7 +1660,7 @@
 		(fields_autoplaced yes)
 		(uuid "cb23c46d-68a6-4ed4-8d30-2c2582c8c87a")
 		(property "Reference" "J2"
-			(at 161.29 86.9949 90)
+			(at 198.12 86.9949 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1995,8 +1670,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "B2"
-			(at 161.29 89.5349 90)
+		(property "Value" "B-"
+			(at 198.12 89.5349 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2006,8 +1681,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_Wire:SolderWirePad_1x01_SMD_3x6mm"
-			(at 160.02 88.9 0)
+		(property "Footprint" "project_footprints:EdgeTab_Power_Negative"
+			(at 196.85 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2018,7 +1693,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 88.9 0)
+			(at 196.85 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2029,7 +1704,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 160.02 88.9 0)
+			(at 196.85 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2129,7 +1804,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Pin")
-		(at 116.84 88.9 90)
+		(at 81.28 88.9 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2140,7 +1815,7 @@
 		(fields_autoplaced yes)
 		(uuid "ee1bff54-d3c5-4e8e-af63-77b176e8fbcb")
 		(property "Reference" "J5"
-			(at 118.11 86.9949 90)
+			(at 82.55 86.9949 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2150,8 +1825,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "B5"
-			(at 118.11 89.5349 90)
+		(property "Value" "B4"
+			(at 82.55 89.5349 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2161,8 +1836,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_Wire:SolderWirePad_1x01_SMD_3x6mm"
-			(at 116.84 88.9 0)
+		(property "Footprint" "project_footprints:EdgeTab_Signal"
+			(at 81.28 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2173,7 +1848,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 116.84 88.9 0)
+			(at 81.28 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2184,7 +1859,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 116.84 88.9 0)
+			(at 81.28 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2208,7 +1883,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Pin")
-		(at 123.19 88.9 90)
+		(at 88.9 88.9 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2219,7 +1894,7 @@
 		(fields_autoplaced yes)
 		(uuid "f4fce413-8fc5-435e-9130-a05d0de611fd")
 		(property "Reference" "J4"
-			(at 124.46 86.9949 90)
+			(at 90.17 86.9949 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2229,8 +1904,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "B4"
-			(at 124.46 89.5349 90)
+		(property "Value" "B6"
+			(at 90.17 89.5349 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2240,8 +1915,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_Wire:SolderWirePad_1x01_SMD_3x6mm"
-			(at 123.19 88.9 0)
+		(property "Footprint" "project_footprints:EdgeTab_Signal"
+			(at 88.9 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2252,7 +1927,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 123.19 88.9 0)
+			(at 88.9 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2263,7 +1938,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 123.19 88.9 0)
+			(at 88.9 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2285,6 +1960,180 @@
 			)
 		)
 	)
+	(wire (pts (xy 124.46 74.93) (xy 124.46 83.82)) (stroke (width 0) (type default)) (uuid "d02c34f3-ce8f-4635-b759-82abb1a5c2bb"))
+	(wire (pts (xy 196.85 74.93) (xy 196.85 83.82)) (stroke (width 0) (type default)) (uuid "213ca000-acb7-4853-9a0c-892e9c99718f"))
+	(no_connect (at 88.9 83.82) (uuid "d5f1b1e9-bffa-41ab-bff7-00621be91234"))
+	(no_connect (at 81.28 83.82) (uuid "9b5dacf6-8e1f-4240-b627-713f67ce1dd8"))
+	(no_connect (at 73.66 83.82) (uuid "964f3b25-a1ec-4322-93f6-559ac68d6aea"))
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 66.04 88.9 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bdf36714-9242-43ee-b912-050c5f304bf5")
+		(property "Reference" "J8"
+			(at 67.31 86.9949 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "B7"
+			(at 67.31 89.5349 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "project_footprints:EdgeTab_Signal"
+			(at 66.04 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 66.04 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 66.04 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "aaabf711-696b-4805-b2ee-ba8c54e71036")
+		)
+		(instances
+			(project "battery-carrier-4s"
+				(path "/a06b61e4-2f71-47df-8675-3e2b29815e6c"
+					(reference "J8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(no_connect (at 66.04 83.82) (uuid "7f82b332-8320-4946-94af-c5cb542a1a20"))
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 177.8 88.9 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b2779a82-dd9c-48de-921a-09093fe6b466")
+		(property "Reference" "J9"
+			(at 179.07 86.9949 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "B1"
+			(at 179.07 89.5349 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "project_footprints:EdgeTab_Signal"
+			(at 177.8 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 177.8 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "786e3801-29f9-4e6e-8ff5-657c3d71c808")
+		)
+		(instances
+			(project "battery-carrier-4s"
+				(path "/a06b61e4-2f71-47df-8675-3e2b29815e6c"
+					(reference "J9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "Pack" (exclude_from_sim no) (at 22 25 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "4cf911ea-432d-46db-843a-4beb7bfaa0fe"))
+	(text "4S1P   Li-Ion 18650" (exclude_from_sim no) (at 43 25 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "dee01d94-7f33-4d6c-9617-5b073b159116"))
+	(text "Voltage" (exclude_from_sim no) (at 22 30 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "631a9f83-f940-46f3-b3fc-a6a510a59687"))
+	(text "14.4 V nominal   16.8 V max" (exclude_from_sim no) (at 43 30 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "71f93c72-eaa3-41d7-a871-e21126ce33d2"))
+	(text "Current rating" (exclude_from_sim no) (at 22 35 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "9796971a-8642-48e6-9afe-6dbe1fa88553"))
+	(text "TBD" (exclude_from_sim no) (at 43 35 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "976ad562-f51b-4ea4-9d41-3eed719d985b"))
+	(polyline (pts (xy 22 38) (xy 77 38)) (stroke (width 0.15) (type solid)) (fill (type none)) (uuid "6c99b1f2-6fb7-4181-9c3b-e0ffda0c49ba"))
+	(text "External BMS required" (exclude_from_sim no) (at 22 41 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "498da41a-68d2-4e9e-8ea1-628c2dbd0143"))
+	(text "Unused on 4S" (exclude_from_sim no) (at 65 97 0) (effects (font (size 1.15 1.15) ) (justify left)) (uuid "a5bae558-4e51-4c80-aaa3-db90c0938d8d"))
+	(text "Pack and cell taps" (exclude_from_sim no) (at 149 97 0) (effects (font (size 1.15 1.15) ) (justify left)) (uuid "55199635-259e-425e-95be-b4493fec60d3"))
 	(sheet_instances
 		(path "/"
 			(page "1")
