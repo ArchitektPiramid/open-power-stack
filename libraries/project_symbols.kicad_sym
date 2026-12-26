@@ -884,7 +884,7 @@
 				)
 			)
 			(pin input line
-				(at -20.32 -20.32 0)
+				(at -20.32 0 0)
 				(length 5.08)
 				(name "VC9"
 					(effects
@@ -921,7 +921,7 @@
 				)
 			)
 			(pin input line
-				(at -20.32 -17.78 0)
+				(at -20.32 -2.54 0)
 				(length 5.08)
 				(name "VC8"
 					(effects
@@ -958,7 +958,7 @@
 				)
 			)
 			(pin input line
-				(at -20.32 -15.24 0)
+				(at -20.32 -5.08 0)
 				(length 5.08)
 				(name "VC7"
 					(effects
@@ -995,7 +995,7 @@
 				)
 			)
 			(pin input line
-				(at -20.32 -12.7 0)
+				(at -20.32 -7.62 0)
 				(length 5.08)
 				(name "VC6"
 					(effects
@@ -1069,7 +1069,7 @@
 				)
 			)
 			(pin input line
-				(at -20.32 -7.62 0)
+				(at -20.32 -12.7 0)
 				(length 5.08)
 				(name "VC4"
 					(effects
@@ -1087,7 +1087,7 @@
 				)
 			)
 			(pin input line
-				(at -20.32 -5.08 0)
+				(at -20.32 -15.24 0)
 				(length 5.08)
 				(name "VC3"
 					(effects
@@ -1105,7 +1105,7 @@
 				)
 			)
 			(pin input line
-				(at -20.32 -2.54 0)
+				(at -20.32 -17.78 0)
 				(length 5.08)
 				(name "VC2"
 					(effects
@@ -1123,7 +1123,7 @@
 				)
 			)
 			(pin input line
-				(at -20.32 0 0)
+				(at -20.32 -20.32 0)
 				(length 5.08)
 				(name "VC1"
 					(effects
@@ -1141,7 +1141,7 @@
 				)
 			)
 			(pin input line
-				(at -20.32 2.54 0)
+				(at -20.32 -22.86 0)
 				(length 5.08)
 				(name "VC0"
 					(effects
@@ -1719,7 +1719,7 @@
 				)
 			)
 			(pin input line
-				(at -20.32 -22.86 0)
+				(at -20.32 2.54 0)
 				(length 5.08)
 				(name "VC10"
 					(effects

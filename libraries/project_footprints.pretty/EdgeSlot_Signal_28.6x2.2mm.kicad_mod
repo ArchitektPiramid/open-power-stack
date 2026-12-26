@@ -1,0 +1,97 @@
+(footprint "EdgeSlot_Signal_28.6x2.2mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(layer "F.Cu")
+	(descr "Battery carrier signal slot, 28.6 x 2.2 mm")
+	(property "Reference" "REF**"
+		(at 0 7 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "427bb6d1-3078-42a8-ab7c-d040fad88f98")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "EdgeSlot_Signal_28.6x2.2mm"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9baf765a-8dc9-4ee2-8787-55236fb8fedf")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f6931cbe-1efc-429d-92fe-a838a6f287e4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c366bf00-38a4-4890-a141-034633f07d84")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -13.2 -1.1)
+		(end 13.2 -1.1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "b46eebec-627e-42ff-b355-e93618cb65ea")
+	)
+	(fp_line
+		(start 13.2 1.1)
+		(end -13.2 1.1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "328b748f-4f60-46d6-852a-048949f6ce13")
+	)
+	(fp_arc
+		(start -13.2 1.1)
+		(mid -14.3 0)
+		(end -13.2 -1.1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "774f7c41-aa60-4809-88db-611e969729ae")
+	)
+	(fp_arc
+		(start 13.2 -1.1)
+		(mid 14.3 0)
+		(end 13.2 1.1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "39871546-3a45-4917-a10d-91730a701744")
+	)
+	(embedded_fonts no)
+)

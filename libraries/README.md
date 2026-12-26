@@ -1,6 +1,5 @@
 # KiCad libraries
 
-
 ## Components
 
 | Symbol | Part | Footprint |
@@ -12,7 +11,7 @@
 | `BQ76942PFBR` | Battery monitor and protector | `Package_QFP:TQFP-48_7x7mm_P0.5mm` |
 | `ISO1640BDR` | I²C isolator | `Package_SO:SOIC-8_3.9x4.9mm_P1.27mm` |
 
-Unprefixed footprints are in `project_footprints`
+Unprefixed footprints are in `project_footprints`. 
 
 ## Battery carrier contacts
 
@@ -23,6 +22,15 @@ Unprefixed footprints are in `project_footprints`
 | `EdgeTab_Signal` | One per cell tap B1–B7 |
 | `EdgeBridge_7x_P4mm` | One shared board outline for signal contacts |
 
+## BMS 6S contacts
+
+| Footprint | Use |
+| --- | --- |
+| `EdgeReceiver_Power_Positive`, `EdgeReceiver_Power_Negative` | B+ and B− |
+| `EdgeReceiver_Signal` | One per tap position, including unused contacts |
+| `EdgeSlot_Power_7.6x2.2mm` | One cutout per power contact |
+| `EdgeSlot_Signal_28.6x2.2mm` | Shared cutout for all seven taps |
+
 ## Project setup
 
 Keep both library tables beside the `.kicad_pro` file.
@@ -31,5 +39,3 @@ Keep both library tables beside the `.kicad_pro` file.
 | --- | --- |
 | `project_library` | `${KIPRJMOD}/../../../libraries/project_symbols.kicad_sym` |
 | `project_footprints` | `${KIPRJMOD}/../../../libraries/project_footprints.pretty` |
-
-STEP files in `3d-models/` use the same base name as their footprints
